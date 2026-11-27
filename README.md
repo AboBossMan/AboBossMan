@@ -1,6 +1,6 @@
 # Hi, I'm Omar
 
-I'm a third-year Software Engineering student at Alfaisal University in Riyadh. I build AI, cloud and web projects, and I help lead student teams at ACM SIGSOFT.
+I'm a Software Engineering student. I build AI, cloud and web projects.
 
 ## What I'm doing now
 
